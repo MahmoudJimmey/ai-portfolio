@@ -1,0 +1,120 @@
+{
+ "layout": "story",
+ "path": "orascom-development-digital-transformation-associate-el-gouna-ai-lab/index.html",
+ "base": "../",
+ "title": "Mahmoud Gamal, Digital Transformation Associate for the El Gouna AI Lab",
+ "desc": "Digital Transformation Associate · Automation · AI prototypes · Process improvement",
+ "accent": "#b4491f",
+ "headline": "I find slow processes and build the tool that fixes them.",
+ "sub": "Civil engineer turned marketer who builds working automation and AI tools for real teams: a daily newsroom, an SEO audit tool and a job-search bot, each running without supervision.",
+ "for_line": "Written for the Digital Transformation Associate role at the El Gouna AI Lab.",
+ "story_title": "From the building site to the automation",
+ "story_lead": "Four jobs, one habit: watch how the work really happens, then build the thing that removes the manual steps.",
+ "story": [
+  [
+   "2020",
+   "Site engineer",
+   "Supervised roadworks and infrastructure at a naval base in Matruh, coordinating contractors, site teams and military stakeholders.",
+   "how to keep many parties on one deadline."
+  ],
+  [
+   "2021",
+   "Property consultant",
+   "Two years advising buyers and investors and working daily with developers' sales teams in New Cairo.",
+   "how people decide to buy, and what a real lead looks like."
+  ],
+  [
+   "2023",
+   "SEO and content",
+   "190+ SEO articles in two years at EstateBook, then technical SEO at The Address Holding and freelance clients on Upwork.",
+   "what search rewards, and how to read the data."
+  ],
+  [
+   "2026",
+   "Campaigns and AI tools",
+   "At The Address Investments I run paid social, present on camera, brief an agency and a designer, and publish daily for Address Scoop with a workflow I built.",
+   "the brief matters more than the tool."
+  ]
+ ],
+ "stats_title": "Numbers I can back up",
+ "stats": [
+  [
+   "190+",
+   "SEO articles in two years"
+  ],
+  [
+   "2",
+   "keywords on Google page one"
+  ],
+  [
+   "50K+",
+   "TikTok views in 3 months on my own car brand"
+  ],
+  [
+   "4+",
+   "freelance clients, all retained"
+  ]
+ ],
+ "proof_title": "Three things I built and run",
+ "proof_lead": "These are live systems. Every image is real output.",
+ "cases": [
+  [
+   "scoopbot",
+   "A daily newsroom I built: it reads 62 sources four times a day, writes bilingual drafts, checks every figure against its source and waits for one-tap approval. It replaced hours of manual research and copy-paste."
+  ],
+  [
+   "seosuite",
+   "An SEO audit and monitoring tool with about 90 checks that crawls a site and reports problems, so audits that took days run on their own."
+  ],
+  [
+   "autologist",
+   "A news and publishing bot for my own car brand: Arabic copy, fact-checking, Telegram approvals and automatic posting."
+  ]
+ ],
+ "fit_title": "What the El Gouna AI Lab asks for",
+ "fit_intro": "My experience fits the build, test and document parts of this role closely. I have not worked in accounting or hotel operations, and I have no SQL in my CV yet.",
+ "fit": [
+  [
+   "Built something with AI tools",
+   "I built and run a daily newsroom bot, an SEO audit tool and a job-search bot, all with AI coding tools and APIs, and they run on a server without supervision.",
+   "Match"
+  ],
+  [
+   "Prototypes in front of users fast",
+   "I ship a first version, watch how it is used and fix what breaks, for example adding retries and number checks after real failures.",
+   "Match"
+  ],
+  [
+   "Engineering background",
+   "B.Sc. Civil Engineering, Alexandria University, and a year as a field engineer on infrastructure sites.",
+   "Match"
+  ],
+  [
+   "Comfortable with a terminal and code",
+   "I work in Node.js and Python, call APIs and run my own server.",
+   "Match"
+  ],
+  [
+   "Spreadsheets and analysis",
+   "GA4, Search Console and Looker Studio reporting, and KPI sheets for campaigns.",
+   "Match"
+  ],
+  [
+   "Honest assessment and documentation",
+   "Every figure in my bots is checked against its source, and I document each build so others can maintain it.",
+   "Match"
+  ],
+  [
+   "Finance, accounting or operations experience",
+   "I have not worked in these areas. I learn a process by sitting with the people who do it, as I did with developers' sales teams.",
+   "Partial match"
+  ]
+ ],
+ "why_title": "Why this role",
+ "why": [
+  "I want to build practical AI and automation for real teams, and this lab does exactly that, one process at a time. I already work this way on my own projects, and I would like to do it for a business with hotels, a marina and customer care."
+ ],
+ "role": "Digital Marketing Specialist and AI automation builder, The Address Investments",
+ "contact_title": "Let us talk about the role.",
+ "hero_img": "scoop_1"
+}
