@@ -1,0 +1,116 @@
+{
+ "layout": "story",
+ "path": "the-job-portal-junior-ai-automation-special/index.html",
+ "base": "../",
+ "title": "Mahmoud Gamal, Junior AI & Automation Specialist for The Job Portal",
+ "desc": "Junior AI & Automation Specialist · AI Automation · Marketing Systems",
+ "accent": "#0f766e",
+ "headline": "Practical AI automation built for growth",
+ "sub": "Digital marketing specialist with engineering training, building custom AI bots, automated content pipelines, and data-driven marketing workflows in Egypt.",
+ "for_line": "Written for the Junior AI & Automation Specialist role at The Job Portal.",
+ "story_title": "From the building site to the campaign",
+ "story_lead": "Applied engineering discipline across real estate and marketing to build practical AI tools and automated workflows.",
+ "story": [
+  [
+   "2020",
+   "Site engineer",
+   "Supervised roadworks and infrastructure at a naval base in Matruh, coordinating contractors, site teams and military stakeholders.",
+   "how to keep many parties on one deadline."
+  ],
+  [
+   "2021",
+   "Property consultant",
+   "Three years advising buyers and investors and working daily with developers' sales teams in New Cairo.",
+   "how people decide to buy, and what a real lead looks like."
+  ],
+  [
+   "2023",
+   "SEO and content",
+   "190+ SEO articles in two years at EstateBook, then technical SEO at The Address Holding and freelance clients on Upwork.",
+   "what search rewards, and how to read the data."
+  ],
+  [
+   "2026",
+   "Campaigns and AI tools",
+   "At The Address Investments I run paid social, present on camera, brief an agency and a designer, and publish daily for Address Scoop with a workflow I built.",
+   "the brief matters more than the tool."
+  ]
+ ],
+ "stats_title": "Numbers I can back up",
+ "stats": [
+  [
+   "190+",
+   "SEO articles in two years"
+  ],
+  [
+   "2",
+   "keywords on Google page one"
+  ],
+  [
+   "50K+",
+   "TikTok views in 3 months on my own car brand"
+  ],
+  [
+   "4+",
+   "freelance clients, all retained"
+  ]
+ ],
+ "proof_title": "Three things I built and run",
+ "proof_lead": "These are live systems. Every image is real output.",
+ "cases": [
+  [
+   "scoopbot",
+   "Demonstrates full-stack content automation using custom Python scripts and multi-platform publishing workflows."
+  ],
+  [
+   "autologist",
+   "Shows end-to-end automated research, AI image checks, Telegram integration, and social publishing."
+  ],
+  [
+   "ta2keed",
+   "Highlights custom AI agent development using vision AI and Egyptian Arabic NLP for operational risk."
+  ]
+ ],
+ "fit_title": "What The Job Portal asks for",
+ "fit_intro": "My experience matches the required technical skills in AI automation, with a small partial match in formal team management.",
+ "fit": [
+  [
+   "AI & Automation Development",
+   "Built 4 always-on AI marketing bots using Python, Node.js, and APIs to handle web scanning, content generation, and publishing.",
+   "Match"
+  ],
+  [
+   "Prompt Engineering & LLMs",
+   "Engineered prompts across ChatGPT, Claude, and Gemini for bilingual copywriting, fact-checking, and structured data extraction.",
+   "Match"
+  ],
+  [
+   "Marketing & Workflow Automation",
+   "Automated distribution channels using Telegram, WhatsApp, and Instagram Graph API for multi-brand content routing.",
+   "Match"
+  ],
+  [
+   "Analytics & Performance Tracking",
+   "Configured conversion tracking, GA4, Google Tag Manager, and Looker Studio dashboards to measure workflow and campaign output.",
+   "Match"
+  ],
+  [
+   "Cross-Functional Coordination",
+   "Coordinated content creators, designers, and media buyers, ensuring brand governance while implementing automated workflows.",
+   "Match"
+  ],
+  [
+   "Direct Team Management",
+   "Partial match. Directly coordinates designers, writers, and external agencies across projects, though without formal direct reports to date.",
+   "Partial match"
+  ]
+ ],
+ "why_title": "Why this role",
+ "why": [
+  "The Job Portal serves a vital role in Egypt by connecting talent with opportunities. Implementing AI and automation within job platforms can drastically improve content workflows, data handling, and operational speed. My background in building custom Python bots, AI research pipelines, and social integrations allows me to deliver immediate value to your automation initiatives.",
+  "In this role, I will design reliable AI bots, streamline internal workflows using LLMs, and track performance metrics using GA4 and Looker Studio. While I do not have formal direct report management experience yet, my track record coordinating cross-functional teams ensures smooth project execution."
+ ],
+ "role": "Digital Marketing Specialist and Video Presenter, The Address Investments",
+ "contact_title": "Let us discuss AI automation possibiliti",
+ "hero_img": "scoop_1"
+}
